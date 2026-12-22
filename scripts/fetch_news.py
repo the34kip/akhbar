@@ -49,22 +49,7 @@ USER_AGENT = (
 )
 
 FEEDS = [
-    # Persian
-    {"id": "bbc-persian", "name": "BBC فارسی", "url": "https://feeds.bbci.co.uk/persian/rss.xml", "lang": "fa"},
-    {"id": "dw-persian", "name": "DW فارسی", "url": "https://rss.dw.com/syndication/feeds/dwworld.per.xml", "lang": "fa"},
-    {"id": "radiofarda", "name": "رادیو فردا", "url": "https://www.radiofarda.com/api/zrttpol-vomx-tpeoogpi", "lang": "fa"},
-    {"id": "voa-persian", "name": "صدای آمریکا", "url": "https://ir.voanews.com/api/zkup_empmy", "lang": "fa"},
     {"id": "iranintl", "name": "ایران اینترنشنال", "url": "https://iranintl.com/feed", "lang": "fa"},
-    {"id": "euronews-persian", "name": "یورونیوز فارسی", "url": "https://parsi.euronews.com/rss", "lang": "fa"},
-    {"id": "mehr", "name": "خبرگزاری مهر", "url": "https://www.mehrnews.com/rss", "lang": "fa"},
-    {"id": "tabnak", "name": "تابناک", "url": "https://www.tabnak.ir/fa/rss/allnews", "lang": "fa"},
-    {"id": "isna", "name": "ایسنا", "url": "https://www.isna.ir/rss", "lang": "fa"},
-    # English / world
-    {"id": "bbc-world", "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "lang": "en"},
-    {"id": "guardian-world", "name": "The Guardian World", "url": "https://www.theguardian.com/world/rss", "lang": "en"},
-    {"id": "aljazeera", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "lang": "en"},
-    {"id": "dw-english", "name": "DW English", "url": "https://rss.dw.com/rdf/rss-en-all", "lang": "en"},
-    {"id": "npr-world", "name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml", "lang": "en"},
 ]
 
 
