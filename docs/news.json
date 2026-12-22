@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T12:11:37Z",
+ "generated_at": "2026-12-22T12:12:50Z",
  "site": "https://the34kip.github.io/akhbar/",
  "source_count": 14,
- "item_count": 358,
+ "item_count": 359,
  "sources": [
   {
    "id": "bbc-persian",
@@ -11,11 +11,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 29,
-   "items_new": 29,
+   "items_new": 0,
    "items_kept": 29,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "dw-persian",
@@ -24,11 +24,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 16,
-   "items_new": 16,
+   "items_new": 0,
    "items_kept": 16,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "radiofarda",
@@ -37,11 +37,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 20,
-   "items_new": 20,
+   "items_new": 0,
    "items_kept": 20,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "voa-persian",
@@ -50,11 +50,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 20,
-   "items_new": 20,
+   "items_new": 0,
    "items_kept": 20,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "iranintl",
@@ -63,11 +63,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 50,
-   "items_new": 50,
+   "items_new": 20,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "euronews-persian",
@@ -76,11 +76,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 50,
-   "items_new": 50,
+   "items_new": 20,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "mehr",
@@ -89,11 +89,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 30,
-   "items_new": 30,
+   "items_new": 0,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "tabnak",
@@ -102,11 +102,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 30,
-   "items_new": 30,
+   "items_new": 0,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "isna",
@@ -115,11 +115,11 @@
    "lang": "fa",
    "ok": true,
    "items_fetched": 30,
-   "items_new": 30,
+   "items_new": 0,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "bbc-world",
@@ -128,11 +128,11 @@
    "lang": "en",
    "ok": true,
    "items_fetched": 28,
-   "items_new": 28,
+   "items_new": 0,
    "items_kept": 28,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "guardian-world",
@@ -141,11 +141,11 @@
    "lang": "en",
    "ok": true,
    "items_fetched": 45,
-   "items_new": 45,
+   "items_new": 15,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "aljazeera",
@@ -154,11 +154,11 @@
    "lang": "en",
    "ok": true,
    "items_fetched": 25,
-   "items_new": 25,
-   "items_kept": 25,
+   "items_new": 1,
+   "items_kept": 26,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "dw-english",
@@ -167,11 +167,11 @@
    "lang": "en",
    "ok": true,
    "items_fetched": 135,
-   "items_new": 135,
+   "items_new": 105,
    "items_kept": 30,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   },
   {
    "id": "npr-world",
@@ -180,11 +180,11 @@
    "lang": "en",
    "ok": true,
    "items_fetched": 10,
-   "items_new": 10,
+   "items_new": 0,
    "items_kept": 10,
    "error": null,
-   "checked_at": "2026-12-22T12:11:37Z",
-   "last_success": "2026-12-22T12:11:37Z"
+   "checked_at": "2026-12-22T12:12:50Z",
+   "last_success": "2026-12-22T12:12:50Z"
   }
  ],
  "items": [
@@ -277,6 +277,16 @@
    "published": "2026-12-22T12:03:52Z",
    "fetched_at": "2026-12-22T12:11:37Z",
    "summary": "اتحادیه اروپا از انتقال نزدیک به ۱۰ میلیارد یورو کمک مالی به اوکراین برای پشتیبانی از توان نظامی این کشور در جنگ با روسیه خبر داد."
+  },
+  {
+   "title": "با وجود کاهش شدید دما؛ ساکنان برخی مناطق سراوان به تاخیر در توزیع سوخت و آرد اعتراض کردند",
+   "link": "https://www.iranintl.com/202612223855",
+   "source_id": "iranintl",
+   "source": "ایران اینترنشنال",
+   "lang": "fa",
+   "published": "2026-12-22T12:02:29Z",
+   "fetched_at": "2026-12-22T12:12:50Z",
+   "summary": "حال‌وش گزارش داد شهروندان منطقه بم‌پشت، شهر سیرکان و روستاهای اطراف سراوان سه‌شنبه یکم دی‌ماه به توزیع‌نشدن به‌موقع نفت سفید و آرد اعتراض کردند و خواستار رسیدگی فوری نهادهای مسئول شدند. برخی شهروندان ناچارند نفت مورد نیاز خود را با هزینه‌های چندمیلیونی از بازار آزاد تهیه کنند."
   },
   {
    "title": "عبدالعلی دستغیب؛ پیشگام در نقد نو فارسی",
@@ -607,6 +617,16 @@
    "published": "2026-12-22T11:45:55Z",
    "fetched_at": "2026-12-22T12:11:37Z",
    "summary": "یزد- دادستان عمومی و انقلاب تفت از تشکیل پرونده قضایی درباره اهدای چهار سکه به برخی فعالان رسانه‌ای با هدف تأثیرگذاری بر موضوع تغییر کاربری اراضی یک شرکت در این شهرستان خبر داد."
+  },
+  {
+   "title": "China decries US disruption of its Latin America ties after visas revoked",
+   "link": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked",
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2026-12-22T11:45:55Z",
+   "fetched_at": "2026-12-22T12:12:50Z",
+   "summary": "US imposed visa restrictions on nine individuals across Latin America, alleging ties to Chinese influence campaigns."
   },
   {
    "title": "حمله به یک کشتی حامل گاز و دو نفتکش در آب‌های امارات، عراق و عربستان سعودی",
@@ -2897,16 +2917,6 @@
    "published": "2026-12-21T14:53:36Z",
    "fetched_at": "2026-12-22T12:11:37Z",
    "summary": ""
-  },
-  {
-   "title": "محرومیت یک‌جلسه‌ای زنان هوادار استقلال پس از ورود جیمی‌جامپ دختر به زمین",
-   "link": "https://www.iranintl.com/202612213353",
-   "source_id": "iranintl",
-   "source": "ایران اینترنشنال",
-   "lang": "fa",
-   "published": "2026-12-21T14:52:42Z",
-   "fetched_at": "2026-12-22T12:11:37Z",
-   "summary": "کمیته انضباطی فدراسیون فوتبال اعلام کرد تماشاگران زن استقلال به‌دلیل ورود یک تماشاگر به زمین در دیدار این تیم مقابل فجر سپاسی، از حضور در یک مسابقه خانگی محروم شدند. باشگاه استقلال نیز به پرداخت ۳۰۰ میلیون تومان جریمه محکوم شد."
   },
   {
    "title": "نتانیاهو: دستور حمله گسترده به جمهوری اسلامی را صادر کردم اما آیزنکوت و لیبرمن آن را لغو کردند",
