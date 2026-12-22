@@ -1,6 +1,6 @@
 # اخبار (Akhbar)
 
-خبرخوان ساده و خودکار روی گیت‌هاب: هر ۳۰ دقیقه فیدهای RSS عمومی چند رسانه را می‌گیرد، خبر‌ها را یکدست و بدون تکرار می‌کند و در `docs/news.json` می‌نویسد و یک صفحهٔ سادهٔ فارسی (راست‌به‌چپ، سیاه‌وسفید، بدون فایل یا فونت خارجی) در `docs/index.html` می‌سازد.
+خبرخوان ساده و خودکار روی گیت‌هاب: هر ۳۰ دقیقه فید RSS ایران اینترنشنال را می‌گیرد، خبر‌ها را یکدست و بدون تکرار می‌کند و در `docs/news.json` می‌نویسد و یک صفحهٔ سادهٔ فارسی (راست‌به‌چپ، سیاه‌وسفید، بدون فایل یا فونت خارجی) در `docs/index.html` می‌سازد.
 
 هر خبر مستقیم به صفحهٔ اصلی منبع لینک می‌شود؛ متن کامل خبر در این پروژه ذخیره نمی‌شود، فقط عنوان، لینک، نام منبع، زمان انتشار و خلاصهٔ کوتاه.
 
@@ -15,20 +15,7 @@
 
 | منبع | زبان | آدرس فید |
 |---|---|---|
-| BBC فارسی | fa | https://feeds.bbci.co.uk/persian/rss.xml |
-| DW فارسی | fa | https://rss.dw.com/syndication/feeds/dwworld.per.xml |
-| رادیو فردا | fa | https://www.radiofarda.com/api/zrrtpol-vomx-tpeoogpi |
-| صدای آمریکا | fa | https://ir.voanews.com/api/zkup_empmy |
 | ایران اینترنشنال | fa | https://iranintl.com/feed |
-| یورونیوز فارسی | fa | https://parsi.euronews.com/rss |
-| خبرگزاری مهر | fa | https://www.mehrnews.com/rss |
-| تابناک | fa | https://www.tabnak.ir/fa/rss/allnews |
-| ایسنا | fa | https://www.isna.ir/rss |
-| BBC World | en | https://feeds.bbci.co.uk/news/world/rss.xml |
-| The Guardian World | en | https://www.theguardian.com/world/rss |
-| Al Jazeera | en | https://www.aljazeera.com/xml/rss/all.xml |
-| DW English | en | https://rss.dw.com/rdf/rss-en-all |
-| NPR World | en | https://feeds.npr.org/1004/rss.xml |
 
 ## به‌روزرسانی
 
